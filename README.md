@@ -158,9 +158,3 @@ To use new checkpoints copy them into the weights directory (`opt/<task>_s<seed>
   The attribution is faithful to the model but is **not** a better locator of annotated functional sites or BRENDA mutation sites than conservation or alignment divergence; treat it as an explanation of the model, not a mutational-effect predictor.
 * **Conserved-site module** (test, 2,649 enzymes, mean per enzyme; reproduce: `scripts/evaluate_site.py`): fused PatchEX any / catalytic / binding AUROC 0.959 / 0.974 / 0.936, AP 0.628 / 0.663 / 0.480, R-precision 0.557 / 0.571 / 0.428, recall@10% 0.881 / 0.934 / 0.812; the ESM-only branch (no pool) reaches AP 0.607 / 0.663 / 0.463.  The pool improves any-site and binding prediction; catalytic prediction is ESM-only by the validation rule.
 * **Warning**: pool-based detector, held-out ECs: AUROC 0.75 / AP 0.61 for inactive vs active BRENDA variants; the pool-free detector is weaker but needs no pool.
-
-## 6. Tests
-`python tests/test_additivity.py [<weights>/attribution/topt_0.pt]` checks, without any data, that the attribution readout is exactly additive (delta = sum of the per-residue contributions of A minus those of B) and that the checkpoint format loads.
-
-## 7. Licence and citation
-PatchET layers (`patchex/patchet/`) are MIT-licensed (c) 2025 RIA, see `NOTICE`.  The licence of the PatchEX code and weights is to be set by the authors before release.  Citation: to be added.
