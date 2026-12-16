@@ -1,0 +1,9 @@
+# too large for git: distributed separately
+weights/
+datasets/ec_pools/
+__pycache__/
+*.pyc
+work/
+runs/
+derived_data/
+work_smoke/

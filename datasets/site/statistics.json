@@ -1,0 +1,105 @@
+{
+ "n_enzymes": 7785,
+ "n_excluded_no_site_enzymes": 3860,
+ "n_sites": 76971,
+ "roles": {
+  "binding": 54716,
+  "catalytic": 20536,
+  "other": 1719
+ },
+ "source": {
+  "uniprot": 60930,
+  "both": 8353,
+  "mcsa": 7688
+ },
+ "evidence": {
+  "manual": 51402,
+  "automatic": 14725,
+  "M-CSA only": 7688,
+  "none": 3156
+ },
+ "curated_sites": 59757,
+ "counts": {
+  "train": 3560,
+  "val": 1576,
+  "test": 2649,
+  "test_pool_signal": 2358,
+  "test_no_pool_signal": 291,
+  "test_remote30": 2148,
+  "test_remote50": 2523,
+  "test_curated_labels": 1693
+ },
+ "by_split": [
+  {
+   "split": "train",
+   "enzymes": 3560,
+   "labeled": 3560,
+   "ec3": 116,
+   "ec4": 1386,
+   "sites": 36515,
+   "catalytic": 10012,
+   "binding": 25617,
+   "with_pool_signal": 3120,
+   "no_pool_signal": 440,
+   "reviewed": 2643
+  },
+  {
+   "split": "val",
+   "enzymes": 1576,
+   "labeled": 1576,
+   "ec3": 29,
+   "ec4": 551,
+   "sites": 18481,
+   "catalytic": 3850,
+   "binding": 14399,
+   "with_pool_signal": 1417,
+   "no_pool_signal": 159,
+   "reviewed": 1152
+  },
+  {
+   "split": "test",
+   "enzymes": 2649,
+   "labeled": 2649,
+   "ec3": 77,
+   "ec4": 699,
+   "sites": 21975,
+   "catalytic": 6674,
+   "binding": 14700,
+   "with_pool_signal": 2358,
+   "no_pool_signal": 291,
+   "reviewed": 1716
+  }
+ ],
+ "homology_to_train": {
+  "val": {
+   "<30": 1091,
+   "30-40": 302,
+   "40-50": 110,
+   "50-60": 37,
+   "60-70": 9,
+   ">=70": 27
+  },
+  "test": {
+   "<30": 2148,
+   "30-40": 243,
+   "40-50": 132,
+   "50-60": 51,
+   "60-70": 25,
+   ">=70": 50
+  }
+ },
+ "pool_size_quantiles_labeled": {
+  "0.1": 23,
+  "0.25": 516,
+  "0.5": 4588,
+  "0.75": 19928,
+  "0.9": 34803
+ },
+ "no_pooled_ec": {
+  "enzymes": 198,
+  "labeled": 198,
+  "no_level4_ec": 165
+ },
+ "curated_split_enzymes_with_curated_sites": 5435,
+ "sequence_matches_resolved": 7785
+}

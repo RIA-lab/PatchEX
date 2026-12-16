@@ -1,0 +1,7 @@
+PatchEX bundles a copy of the PatchET model layers (patchex/patchet/), released under the MIT licence:
+
+    MIT License, Copyright (c) 2025 RIA   (full text: patchex/patchet/LICENSE)
+    PatchET: see the PatchET publication for the reference
+
+The ESM-2 150M weights (facebook/esm2_t30_150M_UR50D, MIT licence) are downloaded by `transformers` and are not part of this repository.
+The Topt dataset derives from PatchET's release, the pH dataset from EpHod's release; pair labels and functional-site annotations derive from BRENDA, UniProt and M-CSA (see datasets/README.md for their terms).

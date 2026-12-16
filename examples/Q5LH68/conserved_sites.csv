@@ -1,0 +1,13 @@
+position,residue,type,p_catalytic,p_binding
+73,N,binding,0.2993,0.4382
+88,R,binding,0.2148,0.6496
+96,S,binding,0.004,0.4213
+131,D,catalytic,0.3568,0.4403
+133,R,binding,0.2751,0.6733
+190,Q,binding,0.0381,0.4102
+191,R,binding,0.2304,0.6654
+192,N,binding,0.149,0.5851
+209,R,catalytic,0.4916,0.6442
+254,K,binding,0.1921,0.3992
+273,H,catalytic,0.3487,0.3322
+284,Y,catalytic,0.3717,0.3584

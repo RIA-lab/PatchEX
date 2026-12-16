@@ -1,0 +1,15 @@
+name: patchex
+channels: [conda-forge, bioconda, defaults]
+dependencies:
+  - python=3.12
+  - mmseqs2            # pool search / alignment (CPU)
+  - pip
+  - pip:
+      - torch==2.5.1
+      - transformers==4.48.0
+      - numpy==2.2.5
+      - pandas==2.2.3
+      - scipy==1.15.2
+      - scikit-learn==1.6.1
+      - matplotlib==3.10.1
+      - biopython        # optional: Smith-Waterman fallback when MMseqs2 finds no query-reference alignment

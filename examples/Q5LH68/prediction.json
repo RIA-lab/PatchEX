@@ -1,0 +1,193 @@
+{
+ "task": "topt",
+ "name": "Q5LH68",
+ "sequence": "MSLFNDKVAKLLAGHEALLMRKNEPVEEGNGVITRYRYPVLTAAHTPVFWRYDLNEETNPFLMERIGMNATLNAGAIKWDGKYLMLVRVEGADRKSFFAVAESPNGIDNFRFWEYPVTLPEDVVPATNVYDMRLTAHEDGWIYGIFCAERHDDNAPIGDLSSATATAGIARTKDLKNWERLPDLKTKSQQRNVVLHPEFVDGKYALYTRPQDGFIDTGSGGGIGWALIDDITHAEVGEEKIIDKRYYHTIKEVKNGEGPHPIKTPQGWLHLAHGVRNCAAGLRYVLYMYMTSLDDPTRLIASPAGYFMAPVGEERIGDVSNVLFSNGWIADDDGKVFIYYASSDTRMHVATSTIERLVDYCLHTPQDGFSSSASVEILKNLIERNLRLMK",
+ "length": 390,
+ "ec": "2.4.1.281",
+ "optimum": 55.25,
+ "optimum_sd": null,
+ "n_opt_models": 1,
+ "optimum_members": [
+  55.25
+ ],
+ "optimum_unit": "C",
+ "optimum_name": "optimal temperature",
+ "warning": {
+  "query": "Q5LH68",
+  "length": 390,
+  "evidence": {
+   "n_hits": 446,
+   "n_eff": 216.2,
+   "closest_relative_pct_id": 86.9,
+   "median_pct_id": 66.3,
+   "median_query_coverage": 0.99,
+   "pool_size": 966,
+   "caveats": []
+  },
+  "status": "assessed",
+  "consensus_identity": 0.754,
+  "sites": [],
+  "other_conserved_columns": [],
+  "not_assessable": [],
+  "truncation": {
+   "n_terminal": {
+    "flag": false,
+    "est_missing_residues": 0.0,
+    "hits_reaching_terminus": 379,
+    "fraction_of_hits_with_overhang_ge15": 0.011960397656880138
+   },
+   "c_terminal": {
+    "flag": false,
+    "est_missing_residues": 0.0,
+    "hits_reaching_terminus": 276,
+    "fraction_of_hits_with_overhang_ge15": 0.049027788255605484
+   },
+   "internal": {
+    "flag": false,
+    "position_after_query_residue": null,
+    "est_missing_residues": 0.0,
+    "fraction_of_hits_with_insertion": 0.0
+   },
+   "assessed": true,
+   "family_median_length": 394.0,
+   "any_flag": false
+  },
+  "summary": {
+   "strong_warning": false,
+   "weak_warning": false,
+   "truncation_warning": false,
+   "n_strong": 0,
+   "n_weak": 0,
+   "n_not_assessable": 0,
+   "thresholds": {
+    "strong_confidence": 0.575,
+    "weak_confidence": 0.525,
+    "catalytic_column_prob": 0.3,
+    "binding_column_prob": 0.3
+   },
+   "text": "No catalytic or binding column deviates from the family in a damaging way (this is not a guarantee of activity; see caveats)."
+  },
+  "mode": "pool-based"
+ },
+ "sites": {
+  "mode": "fused (pool depth bin >200)",
+  "threshold": 0.3,
+  "n_catalytic": 4,
+  "n_binding": 8,
+  "conserved_sites": [
+   {
+    "position": 73,
+    "residue": "N",
+    "type": "binding",
+    "p_catalytic": 0.2993,
+    "p_binding": 0.4382
+   },
+   {
+    "position": 88,
+    "residue": "R",
+    "type": "binding",
+    "p_catalytic": 0.2148,
+    "p_binding": 0.6496
+   },
+   {
+    "position": 96,
+    "residue": "S",
+    "type": "binding",
+    "p_catalytic": 0.004,
+    "p_binding": 0.4213
+   },
+   {
+    "position": 131,
+    "residue": "D",
+    "type": "catalytic",
+    "p_catalytic": 0.3568,
+    "p_binding": 0.4403
+   },
+   {
+    "position": 133,
+    "residue": "R",
+    "type": "binding",
+    "p_catalytic": 0.2751,
+    "p_binding": 0.6733
+   },
+   {
+    "position": 190,
+    "residue": "Q",
+    "type": "binding",
+    "p_catalytic": 0.0381,
+    "p_binding": 0.4102
+   },
+   {
+    "position": 191,
+    "residue": "R",
+    "type": "binding",
+    "p_catalytic": 0.2304,
+    "p_binding": 0.6654
+   },
+   {
+    "position": 192,
+    "residue": "N",
+    "type": "binding",
+    "p_catalytic": 0.149,
+    "p_binding": 0.5851
+   },
+   {
+    "position": 209,
+    "residue": "R",
+    "type": "catalytic",
+    "p_catalytic": 0.4916,
+    "p_binding": 0.6442
+   },
+   {
+    "position": 254,
+    "residue": "K",
+    "type": "binding",
+    "p_catalytic": 0.1921,
+    "p_binding": 0.3992
+   },
+   {
+    "position": 273,
+    "residue": "H",
+    "type": "catalytic",
+    "p_catalytic": 0.3487,
+    "p_binding": 0.3322
+   },
+   {
+    "position": 284,
+    "residue": "Y",
+    "type": "catalytic",
+    "p_catalytic": 0.3717,
+    "p_binding": 0.3584
+   }
+  ]
+ },
+ "attribution": {
+  "reference_length": 392,
+  "identity_pct": 86.9,
+  "aligned_fraction": 0.997,
+  "n_aligned": 389,
+  "reference_optimum": 56.25,
+  "predicted_difference_opt": -1.0,
+  "predicted_difference_attribution": -0.9491763114929199,
+  "n_models": 4,
+  "definition": "residues[attribution]: signed contribution (label units) of each residue of the query to (optimum(query) - optimum(reference)); positive = raises the query optimum relative to the reference"
+ },
+ "evidence": {
+  "pool": {
+   "file": "examples/input/2.4.1.281.fasta",
+   "sequences": 966,
+   "cluster_representatives": 661
+  },
+  "pool_hits_used": 439,
+  "conservation_inputs": "pool"
+ },
+ "notes": [],
+ "timing": {
+  "pool_search_and_features": 1.1825759410858154,
+  "site_module": 11.150156497955322,
+  "optimum": 1.8274502754211426,
+  "warning": 1.0730111598968506,
+  "attribution": 0.9947860240936279,
+  "total": 16.230836629867554
+ }
+}

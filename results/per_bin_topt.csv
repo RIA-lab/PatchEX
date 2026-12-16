@@ -1,0 +1,229 @@
+task,group,model,split,bin,n,RMSE,MAE,bias
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,<25,88,14.56,12.52,12.52
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,25-37,349,8.896,6.081,5.495
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,37-50,326,8.524,6.247,-0.3821
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,50-65,126,13.51,11.01,-2.29
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,65-80,59,15.88,12.36,-7.379
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),val,>=80,39,16.19,13.17,-12.69
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,<25,93,12.42,10.87,10.87
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,25-37,357,9.348,6.639,5.952
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,37-50,352,9.922,6.827,-0.2104
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,50-65,137,13.78,11.41,-4.704
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,65-80,57,14.44,11.88,-8.83
+topt,0 PatchEX final (opt),PatchEX opt (5-seed ensemble),test,>=80,41,21.38,16.32,-15.92
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,<25,88,14.97,13.43,13.43
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,25-37,349,9.042,6.673,6.386
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,37-50,326,7.444,5.274,-0.02209
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,50-65,126,12.68,10.54,-4.112
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,65-80,59,16.88,13.95,-10
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,val,>=80,39,19.44,16.58,-16.48
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,<25,93,13.82,12.21,12.21
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,25-37,357,9.304,7.064,6.695
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,37-50,352,8.808,5.666,0.2713
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,50-65,137,13.43,11.11,-6.129
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,65-80,57,15.81,13.2,-11.65
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 42,test,>=80,41,23.08,18.85,-18.75
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,<25,88,15.11,12.44,12.42
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,25-37,349,9.469,6.529,5.766
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,37-50,326,9.876,7.11,0.8337
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,50-65,126,14.86,11.62,0.6944
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,65-80,59,15.43,12.51,-3.085
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,val,>=80,39,13.77,10.52,-7.519
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,<25,93,12.15,10.78,10.72
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,25-37,357,10.68,7.544,6.718
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,37-50,352,11.46,7.639,0.8409
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,50-65,137,13.89,11.59,-2.263
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,65-80,57,13.88,11.22,-5.009
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 43,test,>=80,41,19.12,13.1,-10.66
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,<25,88,16.14,14.32,14.32
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,25-37,349,9.24,6.838,6.577
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,37-50,326,7.58,5.062,-0.2782
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,50-65,126,13.71,11.54,-4.263
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,65-80,59,16.61,12.71,-9.538
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,val,>=80,39,17.73,14.8,-14.8
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,<25,93,13.99,12.69,12.69
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,25-37,357,9.553,7.268,7.03
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,37-50,352,8.972,5.828,0.05788
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,50-65,137,13.65,11.82,-6.018
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,65-80,57,16.14,12.98,-11.29
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 44,test,>=80,41,23.74,19.06,-19.04
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,<25,88,14.22,11.41,11.41
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,25-37,349,9.105,5.79,4.326
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,37-50,326,9.883,7.46,-1.285
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,50-65,126,14.75,12.04,-1.762
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,65-80,59,17.1,13.56,-6.072
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,val,>=80,39,14.72,11.49,-9.827
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,<25,93,11.6,9.433,9.403
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,25-37,357,9.71,6.417,4.76
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,37-50,352,11.23,8.111,-0.9535
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,50-65,137,15.39,12.78,-4.35
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,65-80,57,14.75,12.28,-6.947
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 45,test,>=80,41,20.78,15.19,-14.28
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,<25,88,13.43,11.02,11.01
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,25-37,349,8.838,5.78,4.422
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,37-50,326,9.237,7.101,-1.159
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,50-65,126,13.93,11.24,-2.007
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,65-80,59,16.12,12.09,-8.195
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,val,>=80,39,17.92,14.91,-14.83
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,<25,93,11.41,9.374,9.323
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,25-37,357,8.941,6.003,4.558
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,37-50,352,10.49,7.754,-1.268
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,50-65,137,14.76,12.1,-4.76
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,65-80,57,14.34,11.58,-9.246
+topt,"1 PatchEX opt, single seeds",PatchEX opt seed 46,test,>=80,41,22.26,17.09,-16.87
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,<25,88,13.56,12.14,12.14
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,25-37,349,7.401,5.229,4.73
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,37-50,326,6.902,5.344,-2.057
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,50-65,126,13.46,11.41,-5.968
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,65-80,59,18.02,14.98,-12.15
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),val,>=80,39,20.34,17.78,-17.4
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,<25,93,12.51,11.05,11.05
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,25-37,357,7.735,5.62,5.089
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,37-50,352,8.44,5.936,-1.524
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,50-65,137,14.11,12.12,-8.215
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,65-80,57,17.33,14.21,-13.5
+topt,2 other arms (cons_site input),site_rmse (5-seed ensemble),test,>=80,41,24.17,20.29,-20.12
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,<25,88,15.29,13.3,13.3
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,25-37,349,9.34,6.43,5.975
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,37-50,326,8.331,6.073,-0.5551
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,50-65,126,13.44,11.2,-2.993
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,65-80,59,16.63,12.99,-8.258
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),val,>=80,39,17.14,14.17,-13.63
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,<25,93,13.43,11.82,11.82
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,25-37,357,9.404,6.7,6.195
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,37-50,352,9.398,6.469,-0.1609
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,50-65,137,13.52,11.23,-4.683
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,65-80,57,14.69,11.96,-9.939
+topt,2 other arms (cons_site input),site_bal_rmse (seed 43),test,>=80,41,21.89,17.9,-17.38
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,<25,88,14.83,12.19,12.19
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,25-37,349,10.44,6.85,5.589
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,37-50,326,10.22,8.229,-0.0217
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,50-65,126,13.05,10.13,-0.2956
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,65-80,59,14.02,10.78,-5.407
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),val,>=80,39,16.44,13.67,-12.11
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,<25,93,12.78,10.31,10.31
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,25-37,357,10.85,7.29,5.944
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,37-50,352,11.25,8.654,0.5225
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,50-65,137,13.59,11.05,-1.988
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,65-80,57,13.75,11.16,-7.285
+topt,2 other arms (cons_site input),site_soft_bal (seed 43),test,>=80,41,21.25,16.92,-15.07
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,<25,88,13.84,12.43,12.43
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,25-37,349,7.763,5.455,5.006
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,37-50,326,7.243,5.443,-1.735
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,50-65,126,13.52,11.47,-5.745
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,65-80,59,17.66,14.43,-11.37
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",val,>=80,39,19.47,16.54,-16.27
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,<25,93,12.6,11.32,11.32
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,25-37,357,8.051,5.832,5.321
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,37-50,352,8.555,5.843,-1.277
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,50-65,137,14.03,11.91,-7.678
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,65-80,57,16.93,13.75,-12.74
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous, plain retrain (4-seed ensemble; seed 43 not in val set of runs)",test,>=80,41,24.17,20.11,-19.92
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,<25,93,14.53,11.97,11.97
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,25-37,357,9.358,5.967,4.882
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,37-50,352,10.97,8.001,-1.815
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,50-65,137,15.22,12.92,-5.214
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,65-80,57,16.37,13.48,-9.885
+topt,4 baselines (test predictions only),"PatchET arch., our protocol (5-seed ensemble)",test,>=80,41,21.6,15.91,-15.81
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,<25,93,11.96,10.87,10.87
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,25-37,357,7.903,5.409,4.841
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,37-50,352,7.893,5.819,-1.823
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,50-65,137,14.23,12.35,-8.787
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,65-80,57,20.93,18.03,-16.61
+topt,4 baselines (test predictions only),TemBERTure arch. (retrained),test,>=80,41,28.74,25.39,-25.39
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,<25,93,10.53,8.866,8.747
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,25-37,357,8.551,5.432,3.459
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,37-50,352,9.4,6.865,-2.536
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,50-65,137,16.11,14.08,-9.224
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,65-80,57,21.52,18.65,-15.31
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 42",test,>=80,41,28.28,23.52,-23.08
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,<25,93,12.65,11.46,11.46
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,25-37,357,7.978,5.422,4.893
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,37-50,352,7.893,5.859,-2.348
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,50-65,137,14.86,12.94,-9.341
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,65-80,57,22.5,19.49,-18.38
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 43",test,>=80,41,30.77,27.29,-27.29
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,<25,93,13.39,12.39,12.39
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,25-37,357,8.864,6.504,6.172
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,37-50,352,7.919,5.767,-0.5842
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,50-65,137,13.47,11.67,-7.796
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,65-80,57,20.6,17.43,-16.15
+topt,5 per-seed baseline runs,"TemBERTure arch. retrained, seed 44",test,>=80,41,28.79,25.81,-25.81
+topt,4 baselines (test predictions only),Seq2Topt (released),test,<25,93,16.57,14.11,14.08
+topt,4 baselines (test predictions only),Seq2Topt (released),test,25-37,357,11.94,8.766,7.841
+topt,4 baselines (test predictions only),Seq2Topt (released),test,37-50,352,9.813,6.875,1.117
+topt,4 baselines (test predictions only),Seq2Topt (released),test,50-65,137,12.65,10.34,-4.901
+topt,4 baselines (test predictions only),Seq2Topt (released),test,65-80,57,17.95,15.31,-12.74
+topt,4 baselines (test predictions only),Seq2Topt (released),test,>=80,41,21.15,16.35,-15.96
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,<25,93,14.84,13.8,13.8
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,25-37,357,9.447,7.473,7.205
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,37-50,352,7.753,5.258,0.01118
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,50-65,137,12.94,11.03,-8.765
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,65-80,57,18.69,16.49,-15.77
+topt,4 baselines (test predictions only),Seq2Topt/Seq2Tm arch. (retrained),test,>=80,41,26.45,22.97,-22.97
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,<25,93,15.11,13.82,13.8
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,25-37,357,10.45,7.864,7.391
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,37-50,352,8.691,5.87,-0.04675
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,50-65,137,13.58,11.65,-8.262
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,65-80,57,18.32,15.8,-14.13
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 0",test,>=80,41,24.8,20.82,-20.56
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,<25,93,15.4,14.18,14.12
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,25-37,357,9.458,7.422,7.008
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,37-50,352,8.454,5.698,0.05995
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,50-65,137,13.56,11.55,-8.981
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,65-80,57,19.44,16.75,-15.76
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 1",test,>=80,41,27.03,23.3,-23.11
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,<25,93,14.63,13.49,13.49
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,25-37,357,9.268,7.472,7.217
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,37-50,352,7.457,5.296,0.02035
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,50-65,137,12.78,10.75,-9.052
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,65-80,57,19.92,18.34,-17.42
+topt,5 per-seed baseline runs,"Seq2Topt/Seq2Tm arch. retrained, seed 2",test,>=80,41,28.17,25.23,-25.23
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,<25,93,12.6,10.81,10.81
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,25-37,357,7.898,5.46,4.37
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,37-50,352,8.165,5.409,-1.202
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,50-65,137,13.69,11.48,-8.043
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,65-80,57,19.21,16.58,-15.19
+topt,4 baselines (test predictions only),ESM1v-SVR recipe (retrained),test,>=80,41,25.72,21.75,-21.53
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,<25,93,14.32,12.56,12.56
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,25-37,357,8.543,5.885,5.511
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,37-50,352,8.336,6.08,-1.553
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,50-65,137,13.43,11.59,-7.652
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,65-80,57,17.25,14.02,-12.55
+topt,4 baselines (test predictions only),DeepSTABp-like (retrained),test,>=80,41,22.86,20.28,-20.28
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,<25,93,13.56,11.89,11.89
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,25-37,357,8.678,5.791,5.091
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,37-50,352,8.576,6.318,-1.998
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,50-65,137,13.8,11.91,-7.845
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,65-80,57,17.54,14,-12.4
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 0",test,>=80,41,23.04,20.39,-20.39
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,<25,93,14.64,12.92,12.92
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,25-37,357,8.506,6.021,5.717
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,37-50,352,8.136,5.665,-1.628
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,50-65,137,14.22,12.57,-8.121
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,65-80,57,18.84,14.94,-13.35
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 1",test,>=80,41,22.65,19.94,-19.94
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,<25,93,14.87,12.88,12.88
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,25-37,357,8.895,6.091,5.726
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,37-50,352,8.823,6.639,-1.034
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,50-65,137,12.94,10.8,-6.99
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,65-80,57,16.22,13.79,-11.91
+topt,5 per-seed baseline runs,"DeepSTABp-like retrained, seed 2",test,>=80,41,23.36,20.53,-20.53
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,<25,93,12.58,9.735,9.588
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,25-37,357,9.984,6.939,3.563
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,37-50,352,12.2,9.253,-2.163
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,50-65,137,16.1,13.41,-4.938
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,65-80,57,17.55,14.77,-9.111
+topt,4 baselines (test predictions only),PatchET (released checkpoint),test,>=80,41,22.19,16.05,-11.4
+topt,4 baselines (test predictions only),DeepET (released),test,<25,93,23.95,22.66,22.66
+topt,4 baselines (test predictions only),DeepET (released),test,25-37,357,16.49,14.42,14.4
+topt,4 baselines (test predictions only),DeepET (released),test,37-50,352,11.09,7.305,5.899
+topt,4 baselines (test predictions only),DeepET (released),test,50-65,137,12.47,9.895,-1.799
+topt,4 baselines (test predictions only),DeepET (released),test,65-80,57,14.68,11.93,-5.415
+topt,4 baselines (test predictions only),DeepET (released),test,>=80,41,15.92,11.74,-10.23
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,<25,93,12.72,11.51,11.51
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,25-37,357,7.96,5.987,5.593
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,37-50,352,7.948,5.495,-1.179
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,50-65,137,13.76,11.76,-8.214
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,65-80,57,17.17,14.34,-13.83
+topt,3 previous PatchEX (conservation channels only),"PatchEX previous (stage 1R, 5-seed ensemble, test predictions only)",test,>=80,41,25.64,22.19,-22.17
