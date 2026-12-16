@@ -25,7 +25,7 @@ export MMSEQS=/path/to/mmseqs               # only if mmseqs is not on PATH
 ```
 * ESM-2 (`facebook/esm2_t30_150M_UR50D`) is downloaded by `transformers` on first use; offline: `export ESM_PATH=/path/to/snapshot`.
 * A GPU is recommended (ESM-2 + encoder); CPU works for single sequences (slower).  MMseqs2 is only needed for `--ec_pool` and `--reference`.
-* **Weights** (opt checkpoints 0.7 GB each: 5 seeds x 2 tasks, attribution ensembles, site and warning models) are not stored in git.  Download the `patchex_weights/` bundle and either unpack it as `weights/` inside this repository, place it next to the repository (`../patchex_weights/`), or point to it: `export PATCHEX_WEIGHTS=/path/to/patchex_weights`.
+* **Weights** are not stored in git; they are attached to the GitHub release.  Download them with `python scripts/download_weights.py` (default model: opt seed 43 for Topt and pHopt, attribution, site and warning modules, about 1.7 GB; add `--ensemble` for the other four opt seeds, 7.5 GB in total).  They are unpacked into `weights/` inside this repository; to keep them elsewhere use `--out DIR` and `export PATCHEX_WEIGHTS=DIR`.
 * **EC pools** (the sequences of an enzyme class, needed only for pool conservation) are not stored in git either: download the ones you need, see 2.1.  Datasets in `datasets/` (see `datasets/README.md`).
 
 ## 2. Inference
